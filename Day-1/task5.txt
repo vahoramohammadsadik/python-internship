@@ -1,0 +1,6 @@
+Research
+
+Instagram uses Python on its backend. Its web service is built with Django,
+ a Python web framework, which handles the server side of the app. 
+That engineering post is several years old, but it's an official source.
+ Open it, then write 2–3 sentences yourself.

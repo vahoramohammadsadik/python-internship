@@ -1,0 +1,10 @@
+Explain in your own words
+
+Read these ideas, close them, then write your own 3–4 sentences for each.
+
+Programming: giving a computer exact, step-by-step instructions, like a recipe, in a language it can process.
+ Think about why precision matters and what problems programs solve.
+Python: a programming language known for readable, English-like syntax. 
+It's popular because it's beginner-friendly, has many ready-made libraries, and is used in web development, data analysis, AI and automation.
+Git vs GitHub: Git is a tool on your computer that tracks changes to your files.
+ GitHub is a website that stores Git repositories online so you can share and collaborate.
